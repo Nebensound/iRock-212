@@ -9,6 +9,8 @@
 #pragma once
 #include "HardwareVersion.h"
 #define HW_NAME iRock 212
-#ifndef SW_VERSION
-#define SW_VERSION DEVELOPERVERSION
-#endif // SW_VERSION
+// The pipeline sets the version of a release; a build on a developer's
+// computer has none.
+#ifndef FIRMWARE_VERSION
+#define FIRMWARE_VERSION "DEVELOPERVERSION"
+#endif // FIRMWARE_VERSION
